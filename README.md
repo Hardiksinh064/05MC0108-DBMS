@@ -5,5 +5,8 @@ Coursework archive for **MCA Sem-1 (AY 2026-27)** in PDF format.
 ## 📂 Contents
 * **Lab Book:** Practical lab records and exercises.
 * **Case Study:** MongoDB setup and CRUD operations on a `students` collection.
-* **SQL Assignments:** Free SQL and MongoDB program solutions executed via OneCompiler.
-* **MOOC Certificates:** Completion certificates for database and SQL courses.
+* **SQL & NoSQL Assignments:** SQL programs executed on **FreeSQL** and MongoDB programs executed on **OneCompiler**.
+* **MOOC Certificates (Infosys Springboard):**
+  * *Oracle PL/SQL*
+  * *NoSQL and MongoDB*
+  * *Learning Apache Cassandra*
