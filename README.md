@@ -1,9 +1,9 @@
-# College DBMS Coursework Repository
+# 05MC0108 - Database Management System (DBMS)
 
-A structured archive of my Database Management System (DBMS) college work, lab records, and certifications. All materials in this repository are organized and uploaded in PDF format.
+Coursework archive for **MCA Sem-1 (AY 2026-27)** in PDF format.
 
-## 📂 Repository Contents
-* **Lab Book:** Complete practical lab records and exercises.
-* **Case Study:** Detailed database analysis and system design case studies.
-* **SQL Assignments:** Solution files for Free SQL assignments practiced and executed using OneCompiler.
-* **MOOC Certificates:** Completion certificates earned from relevant database and SQL online courses.
+## 📂 Contents
+* **Lab Book:** Practical lab records and exercises.
+* **Case Study:** MongoDB setup and CRUD operations on a `students` collection.
+* **SQL Assignments:** Free SQL and MongoDB program solutions executed via OneCompiler.
+* **MOOC Certificates:** Completion certificates for database and SQL courses.
